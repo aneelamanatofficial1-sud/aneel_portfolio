@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aneel | Professional Graphic Designer & Client Portal</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom font for a professional look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+        }
+        /* Custom utility for the main color theme */
+        .color-primary {
+            color: #0d9488; /* Teal-600 */
+        }
+        .bg-primary {
+            background-color: #0d9488;
+        }
+        .border-primary {
+            border-color: #0d9488;
+        }
+        /* Style for subtle shadows on cards */
+        .card-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#0d9488', // Teal-600
+                        'secondary': '#111827', // Gray-900
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="text-secondary">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- START LOGO: SVG Placeholder and Text Title -->
+            <div class="flex items-center space-x-2">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" class="color-primary" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Geometric design representing layering/structure -->
+                    <rect x="2" y="2" width="10" height="10" rx="2" fill="currentColor"/>
+                    <rect x="12" y="12" width="10" height="10" rx="2" fill="currentColor" opacity="0.6"/>
+                    <rect x="7" y="7" width="10" height="10" rx="2" stroke="currentColor" stroke-width="2" class="text-secondary"/>
+                </svg>
+                <h1 class="text-xl font-bold color-primary tracking-wider">ANEEL DESIGN</h1>
+            </div>
+            <!-- END LOGO -->
+            <nav class="hidden sm:flex space-x-6 text-gray-600">
+                <a href="#skills" class="hover:color-primary transition duration-150">Skills</a>
+                <a href="#experience" class="hover:color-primary transition duration-150">Portfolio</a>
+                <a href="#contact" class="px-4 py-1.5 bg-primary text-white rounded-full hover:bg-teal-700 transition duration-150 shadow-md">Get Started</a>
+            </nav>
+            <!-- Mobile Menu Placeholder (Hides on desktop) -->
+            <button class="sm:hidden text-gray-700 hover:color-primary">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-24">
+
+        <!-- 1. Hero Section -->
+        <section class="text-center pb-20">
+            <p class="text-lg font-medium text-gray-500 mb-3">4 Years of Professional Expertise</p>
+            <h2 class="text-5xl md:text-7xl font-extrabold leading-tight tracking-tighter mb-6">
+                Hi, I'm <span class="color-primary block lg:inline">Aneel,</span>
+                Your Design Specialist.
+            </h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                I transform ideas into high-impact visuals. Specializing in branding, marketing materials, and digital assets, I deliver quality and speed, guaranteed.
+            </p>
+            <a href="#contact" class="inline-flex items-center space-x-2 px-8 py-3 bg-secondary text-white font-semibold rounded-full hover:bg-gray-700 transition duration-300 transform hover:scale-[1.02] shadow-xl">
+                <span>Book a Free Consultation</span>
+                <i data-lucide="arrow-right" class="w-5 h-5"></i>
+            </a>
+        </section>
+
+        <!-- 2. The Toolkit (Skills) Section -->
+        <section id="skills" class="py-16">
+            <h3 class="text-3xl font-bold text-center mb-12">My Core Design Toolkit</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- Skill Card 1: Adobe Illustrator -->
+                <div class="bg-white p-6 rounded-xl card-shadow border-t-4 border-orange-500 hover:shadow-lg transition duration-300">
+                    <i data-lucide="pen-tool" class="w-8 h-8 text-orange-500 mb-4"></i>
+                    <h4 class="text-xl font-semibold mb-2">Adobe Illustrator (AI)</h4>
+                    <p class="text-gray-600">Vector mastery for scalable logos, detailed illustrations, and complex brand guidelines. Precision is key.</p>
+                </div>
+
+                <!-- Skill Card 2: Adobe Photoshop -->
+                <div class="bg-white p-6 rounded-xl card-shadow border-t-4 border-sky-500 hover:shadow-lg transition duration-300">
+                    <i data-lucide="camera" class="w-8 h-8 text-sky-500 mb-4"></i>
+                    <h4 class="text-xl font-semibold mb-2">Adobe Photoshop (PS)</h4>
+                    <p class="text-gray-600">Expert-level photo retouching, manipulation, digital painting, and high-fidelity mockups for web and print.</p>
+                </div>
+
+                <!-- Skill Card 3: Canva -->
+                <div class="bg-white p-6 rounded-xl card-shadow border-t-4 border-purple-500 hover:shadow-lg transition duration-300">
+                    <i data-lucide="layout-dashboard" class="w-8 h-8 text-purple-500 mb-4"></i>
+                    <h4 class="text-xl font-semibold mb-2">Canva Pro Specialist</h4>
+                    <p class="text-gray-600">Rapid design and template creation for social media, presentations, and fast-turnaround marketing collateral.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 3. Experience & Portfolio Section -->
+        <section id="experience" class="py-16 bg-white rounded-xl shadow-inner my-12">
+            <h3 class="text-3xl font-bold text-center mb-12">My Design Track Record</h3>
+
+            <div class="max-w-4xl mx-auto">
+                <!-- Highlighted Experience -->
+                <div class="mb-10 p-6 bg-primary/10 rounded-lg border-l-4 border-primary">
+                    <p class="text-sm font-medium color-primary">PREVIOUS CLIENT FOCUS</p>
+                    <h4 class="text-2xl font-bold mt-1 mb-2">Shelly Dispatch Services</h4>
+                    <p class="text-gray-700">I developed critical branding assets, marketing materials, and informational graphics that streamlined their communication and boosted their professional image in the logistics sector.</p>
+                </div>
+
+                <!-- Portfolio Gallery Placeholder (Replace with your actual work!) -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="aspect-video bg-gray-200 rounded-lg flex items-center justify-center text-sm text-gray-500 font-semibold card-shadow">
+                        Logo Design Sample 1
+                    </div>
+                    <div class="aspect-video bg-gray-200 rounded-lg flex items-center justify-center text-sm text-gray-500 font-semibold card-shadow">
+                        Social Media Ad
+                    </div>
+                    <div class="aspect-video bg-gray-200 rounded-lg flex items-center justify-center text-sm text-gray-500 font-semibold card-shadow">
+                        Banner Concept
+                    </div>
+                    <div class="aspect-video bg-gray-200 rounded-lg flex items-center justify-center text-sm text-gray-500 font-semibold card-shadow">
+                        Infographic
+                    </div>
+                </div>
+                <p class="text-center text-gray-500 mt-6 text-sm">
+                    (These are placeholders. Click to view my full portfolio!)
+                </p>
+            </div>
+        </section>
+
+        <!-- 4. Contact Section -->
+        <section id="contact" class="py-16">
+            <h3 class="text-3xl font-bold text-center mb-4">Ready to Start a Project?</h3>
+            <p class="text-center text-gray-600 mb-10">Send me a message and I'll get back to you within 24 hours.</p>
+
+            <form id="contactForm" class="max-w-lg mx-auto bg-white p-8 rounded-xl card-shadow border border-gray-100">
+
+                <div class="mb-4">
+                    <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Your Name</label>
+                    <input type="text" id="name" name="name" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary transition duration-150">
+                </div>
+
+                <div class="mb-4">
+                    <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Your Email</label>
+                    <input type="email" id="email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary transition duration-150">
+                </div>
+
+                <div class="mb-6">
+                    <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Project Details</label>
+                    <textarea id="message" name="message" rows="4" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary transition duration-150"></textarea>
+                </div>
+
+                <button type="submit" class="w-full px-6 py-3 bg-primary text-white font-semibold rounded-lg hover:bg-teal-700 transition duration-300 transform hover:scale-[1.01] shadow-lg">
+                    Send Inquiry
+                </button>
+
+                <!-- Confirmation Message Box (Initially hidden) -->
+                <div id="confirmationBox" class="hidden mt-6 p-4 bg-green-100 border border-green-400 text-green-700 rounded-lg" role="alert">
+                    <div class="flex items-center">
+                        <i data-lucide="check-circle" class="w-5 h-5 mr-2"></i>
+                        <p class="font-semibold">Message Sent!</p>
+                    </div>
+                    <p class="text-sm mt-1">Thank you for reaching out, Aneel will contact you shortly.</p>
+                </div>
+
+            </form>
+            
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-white py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="mb-2">&copy; 2025 Aneel Design. All rights reserved.</p>
+            <p class="text-sm text-gray-400">
+                Contact: <a href="mailto:aneel@yourdomain.com" class="hover:color-primary transition duration-150">aneel@yourdomain.com</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- JS for Icon Replacement and Form Handling -->
+    <script>
+        // Replace Lucide icons in the document
+        lucide.createIcons();
+
+        // Simple Form Submission Handler
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Stop the form from submitting normally
+
+            const form = event.target;
+            const confirmationBox = document.getElementById('confirmationBox');
+
+            // In a real application, you would send this data to a server here (e.g., using fetch API)
+
+            // 1. Show Confirmation
+            confirmationBox.classList.remove('hidden');
+            confirmationBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+            // 2. Clear Form
+            form.reset();
+
+            // 3. Hide Confirmation after 5 seconds
+            setTimeout(() => {
+                confirmationBox.classList.add('hidden');
+            }, 5000);
+        });
+
+        // Simple smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+    </script>
+</body>
+</html>
